@@ -1,0 +1,26 @@
+{
+  "name": "Real Life RPG",
+  "short_name": "Life RPG",
+  "description": "Transforme ta vie en RPG.",
+  "lang": "fr",
+  "start_url": "/Real-Life-RPG/",
+  "scope": "/Real-Life-RPG/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#09090D",
+  "theme_color": "#09090D",
+  "icons": [
+    {
+      "src": "/Real-Life-RPG/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/Real-Life-RPG/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
